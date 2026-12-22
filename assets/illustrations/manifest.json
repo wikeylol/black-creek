@@ -1,0 +1,122 @@
+[
+  {
+    "key": "road",
+    "file": "01-road-elijah.png",
+    "title": "Мальчик на горной дороге",
+    "anchor": "scene-1",
+    "show": "При первой встрече с Элайджей.",
+    "prompt": "Use case: illustration-story. Asset type: landscape player handout / virtual tabletop background, cinematic realistic digital painting, contemporary Appalachian mountains in West Virginia USA, muted natural colors, believable everyday details, 16:9 landscape composition. Create ONE full-bleed image, no collage or panels. Scene: on an overcast afternoon a 12-year-old boy with short chestnut hair, a plain blue hoodie, jeans and muddy sneakers stands at the safe shoulder of a winding forest mountain road and raises his hand asking a motorhome to stop. The boy looks like an ordinary worried child, uninjured; a modern motorhome is stopped several meters away, seen from behind at the edge of the composition. Dense green forest, wet asphalt, low clouds. Quiet realistic rural travel atmosphere with subtle uncertainty. No violence, blood, weapons, monsters, portals, ominous eyes, supernatural effects, written captions, logos, watermarks or visible plot spoilers. The motorhome is modern, this is not a historical setting."
+  },
+  {
+    "key": "town",
+    "file": "02-town.png",
+    "title": "Тихий Блэк-Крик",
+    "anchor": "locations",
+    "show": "Утро второго дня, особенно после радиосигнала; первый вечер описывается при фонарях.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. A tiny quiet Appalachian town of only one main street and two short side lanes in a green mountain valley on a bright morning. View from sidewalk at human eye level. A small diner with parked pickup trucks, modest general store, two-bay gas-station workshop, a plain white wooden church farther along. A modern motorhome near the workshop. A resident waters flowers, two children ride ordinary bicycles. Modest buildings, no high-rises and no bustling downtown. Warm lived-in normality. No monsters, portals, tentacles, ruins, cult signs or ominous symbols."
+  },
+  {
+    "key": "diner",
+    "file": "03-diner.png",
+    "title": "Закусочная Мэгги",
+    "anchor": "loc-diner",
+    "show": "При первом посещении; также для разговора с Фрэнком.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. Interior of a small ordinary rural American diner on a late afternoon, red vinyl booths along windows, coffee counter, warm overhead lamps, plates and coffee cups, modest contemporary decor. Outside the windows a quiet intact mountain-town street. Three ordinary middle-aged locals converse quietly; one stocky 58-year-old truck driver sits at the counter looking entirely human, breathing and relaxed, no supernatural cues. Friendly proprietor behind the counter. The composition centers on the environment, not a cast portrait. No horror manifestations, visible blood, cult markings, readable captions or revelation of any plot secret."
+  },
+  {
+    "key": "radio",
+    "file": "04-radio-room.png",
+    "title": "Радиокомната Моррисона",
+    "anchor": "loc-radio",
+    "show": "Утро T+1, при входе к станции и до выхода в эфир.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. Inside a modest absent amateur-radio operator's house in a quiet modern Appalachian town, morning daylight. A small radio room with a believable HF amateur transceiver, microphone, cables, headphones, 12V battery on the floor with safe terminals, and a small map with pins on the wall. Ordinary used desk, empty chair, lived-in functional room; through a window calm green hills and a neighbor's garden. No person present, no ghosts, no corpses, no occult props, no monsters. Radio interface text and map labels are incidental unreadable details, no invented readable plot clues. Restrained uneasy silence."
+  },
+  {
+    "key": "ward_house",
+    "file": "05-ward-house.png",
+    "title": "Дом Уордов",
+    "anchor": "loc-ward-house",
+    "show": "Когда герои подходят к дому; скрытые улики не показаны.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. Exterior of an ordinary modest two-story wooden family home with a front porch and an attached closed garage in a tiny Appalachian town. A child's bicycle by the porch, normal family household details, adjacent neighbor's small house, afternoon daylight after rain. No characters in foreground. The garage doors are closed; do not show hidden blood or any crime scene. Contemporary USA, unremarkable and lived-in, no haunted-house exaggeration, no boarded-up mansion, no occult signs, no monsters or supernatural effects."
+  },
+  {
+    "key": "cabin",
+    "file": "06-forest-cabin.png",
+    "title": "Лесной домик",
+    "anchor": "loc-cabin",
+    "show": "Архив редакции 2.3: на рисунке живой Дэниел; в текущей игре не показывать.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. A small isolated hunting cabin with a rusty corrugated metal roof on a forest clearing, thin chimney smoke, narrow footpath through dense Appalachian woods, late afternoon. A weathered pickup is parked discreetly near the distant dirt road behind trees. An exhausted ordinary 44-year-old bearded father in a plaid shirt stands at the cabin doorway, wary but not threatening; his hands visible and lowered, no gun pointed at anyone. Realistic humble shelter, not a sinister mansion. No supernatural elements, no blood, no violent scene, no written plot clues.",
+    "retired": true
+  },
+  {
+    "key": "mine",
+    "file": "07-mine-entrance.png",
+    "title": "Вход в старую шахту",
+    "anchor": "loc-mine",
+    "show": "При первом подходе к шахте в любое разрешённое время.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. Exterior approach to an abandoned Appalachian coal mine on a wooded hillside outside a tiny contemporary town. Chain-link fence and closed metal gate, concrete guard hut, rusting mine carts and weathered industrial structures. Fresh ordinary tire tracks in damp gravel, a few new coiled electrical cables near a loading shed. Daylight, believable industrial decay. The mine opening is dark but entirely normal. No glowing portal, no tentacles, no occult banners, no supernatural effects, no readable warning text."
+  },
+  {
+    "key": "chamber",
+    "file": "08-chamber.png",
+    "title": "Главный подземный зал",
+    "anchor": "loc-main-hall",
+    "show": "Только после обнаружения главного зала; до проявления аватара.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. An underground chamber deep inside a disused Appalachian mine, BEFORE any ritual activation. Broad wide establishing shot: unnaturally smooth ancient rock walls, a single massive dark stone support in the center with three narrow grooves leading into the floor, a small circle marked on the ground around the stone and several simple metal contact plates along its perimeter. Ordinary modern work lamps and thick industrial cables lead away into TWO side tunnels. A modest analog indicator panel near the entry, with no legible text. The two modern electrical coils are located in other rooms, NOT visible in this central chamber. No figures, no boy, no entity, no glowing portal, no eyes on stone, no tentacles, no floating objects. Entirely still and material, unsettling only through scale, geometry and lighting. Clear playable visibility; not a battle map and not a diagram."
+  },
+  {
+    "key": "outside",
+    "file": "09-outside-world.png",
+    "title": "Дорога за долиной",
+    "anchor": "outside-world",
+    "show": "Только за границей Щита или в подходящем эпилоге.",
+    "prompt": "Use case: illustration-story. Asset type: player handout and virtual tabletop background. One full-bleed 16:9 landscape image, no collage. Cinematic realistic digital painting matching a naturalistic Appalachian road film still: contemporary West Virginia USA, believable everyday materials, subdued natural colors, readable detail, no captions, logos or watermarks. A contemporary rural American mountain highway OUTSIDE the protected valley after a global supernatural disaster. Abandoned ordinary cars with open doors, a damaged concrete overpass in the middle distance, smoke far beyond wooded ridges, and a colossal indistinct dark tentacle-like silhouette moving behind very distant hills. Its enormous scale is barely comprehensible, not an immediate close-up attack. Late gray daylight, restrained apocalyptic dread, cinematic realistic landscape. No dead bodies or gore, no people being injured, no writing or captions. Do not depict the intact tiny town: this is the unprotected external world and a late player reveal."
+  },
+  {
+    "key": "avatar",
+    "file": "10-avatar.png",
+    "title": "Проявление под горой",
+    "anchor": "avatar-reveal",
+    "show": "Только при достижении 6/6; если обряд предотвращён, не показывать.",
+    "prompt": "Use case: precise-object-edit. Asset type: late-finale player handout. Edit the supplied underground chamber image. Preserve the exact same camera, composition, two side passages, floor circle, cables, work lamps, metal contact plates, smooth walls, and especially the SAME TALL central stone support with the same three grooves and its same size and silhouette. Change only the manifestation: add a vast glossy black shapeless organic avatar coalescing around the upper part of that stone and spreading across some of the ceiling. It has numerous small transient eye-like forms in its shifting surface and several irregular thick extensions. Leave enough original stone exposed to recognize the same pillar; do not shrink it into a boulder, do not move the room or objects. Cosmic horror, no humanoid face, no people, no injured child, no blood, no bodies, no writing, no outdoor scene. Preserve readable visibility. The entity's pose must not predetermine whether the players control it or oppose it."
+  },
+  {
+    "key": "roadside_crash",
+    "file": "11-crushed-pickup-night.png",
+    "title": "Смятый пикап после захода солнца",
+    "anchor": "roadside-car",
+    "show": "Только при находке машины в свете фар и фонарей; уже темно.",
+    "prompt": "Use case: illustration-story. Asset type: one landscape 16:9 player handout for a contemporary tabletop horror adventure. Cinematic realistic digital painting, natural muted colors, ordinary West Virginia Appalachian forest on an overcast drizzly afternoon. An abandoned older dark green pickup is stopped safely on a gravel pullout beside a narrow winding paved mountain road. The cab at the driver's position is brutally compressed inward from the outside, roof and left door crushed around the empty driver's seat, while front bumper, front wheels and adjacent trees remain largely untouched: this is not a normal front-end crash. Driver door ajar, tiny dark red drops at the sill and on wet gravel leading towards the woods, no pools of blood. Forest on rising slope behind shoulder. Focus on readable vehicle damage and environmental clue, wide eye-level composition. No people, no child, no corpse, no monster, no visible attack, no tentacles, no portal, no text, no logos, no readable licence plate, no watermark. The player should see an inexplicably damaged empty vehicle without learning who caused it.",
+    "editPrompt": "Use case: lighting-weather edit. Edit the reference image only to change the time of day and lighting. It is now FULL DARKNESS AFTER SUNSET, a rural mountain road at night, no daylight in sky, no visible sun or bright horizon. Keep the exact dark green abandoned pickup, crushed driver's cab, open driver's door, empty driver's seat, intact front bumper, forest geometry, roadside composition and blood droplet clues. Light the crushed cab and the near gravel only by low warm headlights of a motorhome positioned OUTSIDE the frame near camera and one narrow cool-white flashlight beam from outside frame. Forest slopes recede into blackness. The damage and small dark red droplets must remain readable in the lit foreground; distant forest and road genuinely dark, sky almost black. Restrained cinematic realistic horror, not day-for-night blue daylight. Do not add people, children, bodies, monsters, tentacles, writing, fog glow, lens flare or new objects. Preserve composition and all existing details except lighting.",
+    "generationMode": "built-in image_gen; new image followed by lighting edit"
+  },
+  {
+    "key": "blood_trail",
+    "file": "12-blood-trail-night.png",
+    "title": "Кровавый след в ночном лесу",
+    "anchor": "blood-trail",
+    "show": "После остановки у пикапа, при движении с фонарями.",
+    "prompt": "Use case: illustration-story. Asset type: one landscape 16:9 player handout for a contemporary tabletop horror adventure, cinematic realistic digital painting, natural muted colors matching a wet overcast Appalachian forest. Ground-level eye-height view up a narrow woodland route in contemporary West Virginia: a few dark red blood droplets on wet fallen leaves and stones lead into intermittent wide drag marks towards a low natural limestone cave entrance in the middle distance. A disturbed strip of leaf litter, bent fern stems and faint dark wet smear on one stone hint something heavy was dragged this way. Small creek at the cave lip. No people, no bodies, no child, no creature, no tentacles, no portal, no visible murder, no pools of blood, no gore, no supernatural lights, no readable writing, no collage, no logo or watermark. Environment-focused investigative clue with an accessible cave opening, not a huge fantasy cavern.",
+    "editPrompt": "Use case: lighting-weather edit. Change only illumination and time to complete NIGHT AFTER SUNSET. Preserve the exact woodland trail, blood droplet clues, dragged leaf litter, stream and low cave entrance in this image. No daylight, no pale sky, no sunlit mist. A handheld flashlight from outside frame illuminates the near droplets and a second narrow beam illuminates the cave mouth; light falls off sharply, forest background almost black. Cinematic readable night investigation, neutral flashlight light with limited warm spill behind camera; darkness beyond beams. No people, no monsters, no new objects, no text, no gore. Same composition and terrain.",
+    "generationMode": "built-in image_gen; new image followed by lighting edit"
+  },
+  {
+    "key": "daniel_body",
+    "file": "13-daniel-cave-night.png",
+    "title": "Тело Дэниела в боковой пещере",
+    "anchor": "daniel-body",
+    "show": "Только после фактического обнаружения тела. Без крупных планов повреждений.",
+    "prompt": "Use case: illustration-story. Asset type: one landscape 16:9 player handout, restrained cinematic realistic digital painting for a contemporary investigative horror RPG. Shallow natural limestone cave in West Virginia, damp gravel and a small creek channel, soft grey daylight from cave entrance supplemented by a flashlight beam from outside the frame. A deceased adult man aged about 44, short dark hair with stubble beard, in a dark brown work jacket, jeans and muddy boots lies motionless on his side at the far cave wall. Clearly an adult. Clothes intact and cover the body fully. No exposed wounds, no gore, no broken bones, no blood pools, no close-up of face, no melodramatic pose. Tiny dark wet drag trail ends beside the boots. One wedding ring visible on hand, ordinary clothing. A very small patch of translucent dark residue drying on nearby stone, no creature visible. Empty cave beyond branches into a narrow old stone culvert far in background. Wide environmental composition; discovery of a missing adult, not depiction of an attack. No children, no living characters, no monster, no text, no captions, no logos, no watermark.",
+    "editPrompt": "Use case: lighting-weather edit. Change only lighting to a discovery in a cave at NIGHT AFTER SUNSET. Preserve the exact adult deceased man in fully covering brown jacket and jeans, his pose, intact clothes, small wedding ring, cave shape, gravel, stream and distant stone culvert. The exterior opening at left is completely dark, no daylight or visible bright forest. A flashlight beam entering from camera side reveals the man and the nearby wet ground, a second weak beam catches the old culvert. Outside the beams the cave recedes into blackness. The human remains are restrained and non-graphic: add no injuries, no blood pools, no gore. No children, no living people, no creatures, no writing. Wide cinematic realistic composition, credible directional handheld light only.",
+    "generationMode": "built-in image_gen; new image followed by lighting edit"
+  },
+  {
+    "key": "secret_cult",
+    "file": "14-secret-cult.png",
+    "title": "Тайное поклонение Шогготу",
+    "anchor": "cult-meeting",
+    "show": "Собрание T+1, 16:30 при реальном обзоре; катушки в церкви до отправки в 17:30.",
+    "prompt": "Use case: illustration-story. Asset type: one landscape 16:9 player handout for a contemporary tabletop horror RPG, cinematic realistic digital painting with believable modern everyday clothing. Secret side room beneath a small white wooden church in a tiny West Virginia town at evening. Six ordinary adult townspeople aged 40-60 gathered in quiet ritual reverence around a low stone relief: a round design with seven bent branching lines, representing an abstract shapeless being. Pastor in plain dark shirt, a local official in everyday jacket, a middle-aged woman among the adults; faces not portrait close-ups. On an adjacent work table two modern copper electromagnetic coils and ordinary cables wait to be transported later. Plain folding chairs, utility shelving, subtle candlelight mixed with ordinary electric work lamp. View through a slightly open side doorway, emphasis on clandestine worship concealed behind normal community life. No children, no sacrifice, no blood, no robes or fantasy costumes, no live monster, no portals, no supernatural glow, no readable text, no captions, no logos, no watermark. The coils are still in the church, not installed in the final chamber.",
+    "generationMode": "built-in image_gen; new image"
+  }
+]

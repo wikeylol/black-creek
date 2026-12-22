@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Блэк-Крик — сценарий для ведущего</title>
+<style>
+:root{--paper:#faf8f2;--ink:#252d29;--muted:#65716a;--green:#183b32;--accent:#b48a42;--line:#dadfd7;--reading-size:17px;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font:var(--reading-size)/1.75 Georgia,"Times New Roman",serif}
+a{color:#246249;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#915f16}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button,input,.sidebar,.toolbar,.image-note{font-family:system-ui,-apple-system,"Segoe UI",sans-serif}button{cursor:pointer;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--green);padding:7px 12px;font-size:13px}
+.sidebar{position:fixed;inset:0 auto 0 0;width:278px;padding:27px 20px;overflow:auto;background:var(--green);color:#e5eee5;z-index:40;font-size:13px;line-height:1.5}
+.brand{font-size:23px;font-weight:750;letter-spacing:.13em;color:#fff}.subbrand{color:#bccdc0;margin:5px 0 23px;font-size:12px}
+.sidebar input{width:100%;padding:10px;border:1px solid #688375;border-radius:5px;background:#24493e;color:#fff;font-size:13px}.sidebar input::placeholder{color:#c9d7cb}
+.sidebar nav{margin:19px 0}.sidebar summary{cursor:pointer;color:#e4c48a;font-weight:650;margin:19px 0 9px}.sidebar h2{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#e4c48a;margin:22px 0 8px}.sidebar a{display:block;color:#e5eee5;text-decoration:none;padding:6px 9px;border-radius:4px}.sidebar a:hover,.sidebar a.is-current{background:#31584b;color:#fff}.sidebar a[hidden]{display:none}.sidebar .small-link{margin-top:20px;color:#bacdc0;font-size:12px}.sidebar .outline-link{font-size:12px;line-height:1.35;padding:5px 9px}
+.workspace{margin-left:278px}.toolbar{position:sticky;top:0;background:rgba(250,248,242,.97);border-bottom:1px solid var(--line);z-index:30;display:flex;align-items:center;gap:14px;padding:12px 30px;font-size:12px;line-height:1.4}.toolbar .label{color:var(--muted);flex:1}.toolbar a{font-weight:650}.toolbar .font-buttons{display:flex;gap:5px}#menu-button{display:none}
+main{max-width:1080px;margin:0 auto;padding:24px 45px 90px}h1,h2,h3,h4{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.25;color:var(--green);scroll-margin-top:90px}h1{font-size:32px;letter-spacing:-.025em;margin:64px 0 25px;border-bottom:2px solid var(--accent);padding-bottom:18px}h1:first-of-type{font-size:42px;letter-spacing:.06em;margin-top:24px}h2{font-size:24px;margin:44px 0 16px}h3{font-size:19px;margin:30px 0 12px}h4{font-size:17px}
+p{margin:13px 0}li{margin:6px 0}strong{font-weight:750}blockquote{margin:23px 0;padding:9px 24px;border-left:4px solid var(--accent);background:#f0eee4;color:#39483e}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:40px 0}pre{overflow:auto;background:#edf0e9;border:1px solid var(--line);border-radius:6px;padding:18px;font-size:13px;line-height:1.5}code{font-size:.9em}a[id]{display:block;scroll-margin-top:95px}
+blockquote.check-block{border-left:5px solid #2c668e;background:#edf5fa;color:#203e53;padding:13px 22px;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;border-radius:0 7px 7px 0}blockquote.check-block>p:first-child{font-size:12px;line-height:1.5;font-weight:750;letter-spacing:.055em;color:#205578;border-bottom:1px solid #bed5e5;padding-bottom:9px;margin-bottom:12px}blockquote.check-block strong{color:#204e70}
+.table-scroll{overflow-x:auto;margin:20px 0}table{border-collapse:collapse;width:100%;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px;line-height:1.55}th,td{padding:12px 13px;border:1px solid var(--line);text-align:left;vertical-align:top;min-width:90px}th{background:#e5ece2;color:var(--green);font-weight:700}tbody tr:nth-child(even){background:#f2f3ed}
+#scenario img{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;background:#111b15;border-radius:8px;margin:22px auto 7px}a.image-link{display:block;position:relative}a.image-link::after{content:"Открыть на экране игроков ↗";position:absolute;bottom:15px;right:12px;font:12px system-ui,sans-serif;background:rgba(15,29,22,.9);color:#fff;padding:7px 11px;border-radius:5px}.image-note{font-size:12px;color:var(--muted)}.footer{font:12px/1.6 system-ui,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:22px;margin-top:60px}
+@media(max-width:1000px){.sidebar{width:245px}.workspace{margin-left:245px}main{padding:20px 25px 60px}.toolbar{padding:10px 20px;gap:10px}}
+@media(max-width:760px){.sidebar{transform:translateX(-100%);width:278px;box-shadow:10px 0 35px #0004}.workspace{margin-left:0}body.menu-open .sidebar{transform:translateX(0)}#menu-button{display:inline-block}.toolbar .label{display:none}.toolbar{gap:10px;justify-content:space-between}main{padding:12px 19px 60px}h1{font-size:27px}h1:first-of-type{font-size:34px}h2{font-size:22px}blockquote{padding:7px 17px}body.menu-open .workspace::after{content:"";position:fixed;inset:0;background:#0005;z-index:35;pointer-events:none}}
+@media print{.sidebar,.toolbar,.image-link::after{display:none}.workspace{margin:0}main{max-width:none;padding:0;font-size:11pt}h1,h2,h3{break-after:avoid}a{color:inherit;text-decoration:none}#scenario img{max-height:350px}.table-scroll{overflow:visible}pre{white-space:pre-wrap}}
+</style>
+</head>
+<body>
+<aside class="sidebar" id="sidebar">
+<div class="brand">БЛЭК-КРИК</div><div class="subbrand">Материалы ведущего · SWADE</div>
+<label for="nav-search">Найти в навигации</label>
+<input id="nav-search" type="search" placeholder="Сцена, имя, локация…" autocomplete="off">
+<nav aria-label="Главные переходы">
+<h2>За столом</h2>
+<a href="#gm-screen">Памятка мастера</a>
+<a href="#contents">Оглавление</a><a href="#characters">Персонажи</a><a href="#locations">Локации</a><a href="#gallery">Иллюстрации</a><a href="#checks">Проверки</a><a href="#clues">Матрица улик</a><a href="#timeline">Хронология</a><a href="#town-map">Карта города</a><a href="#factions">Знания фракций</a>
+<h2>Сцены</h2>
+<a href="#player-characters">Пять героев игроков</a><a href="Блэк-Крик_герои.html" target="_blank" rel="noopener">Листы для игроков ↗</a>
+<a href="#short-1">1 · Дорога и пещеры</a><a href="#short-2">2 · Закусочная</a><a href="#short-3">3 · Единственный SOS</a><a href="#short-4">4 · Культ</a><a href="#short-5">5 · Шахта и развязка</a><a href="#outside-world">Уход из города</a>
+<h2>Финал</h2><a href="#ritual-turns">Порядок раунда</a><a href="#ritual-states">Состояния контура</a><a href="#pact">Договор и раскол</a><a href="#npc-stats">Характеристики NPC</a><a href="#endings">Концовки</a>
+<details><summary>Имена и персонажи</summary><div id="cast-nav"></div></details>
+<details><summary>Все разделы</summary><div id="outline-nav"></div></details>
+</nav>
+<a class="small-link" href="Блэк-Крик_сценарий.md">Исходный Markdown ↗</a>
+</aside>
+<div class="workspace">
+<header class="toolbar">
+<button id="menu-button" aria-controls="sidebar" aria-expanded="false">Меню</button>
+<span class="label">Локальная версия · нажмите на картинку для показа игрокам</span>
+<a href="#gallery">Иллюстрации</a><a href="#photo-backgrounds">Фотофоны</a><a href="#player-characters">Герои</a><a href="#gm-screen">Памятка</a>
+<div class="font-buttons"><button id="font-smaller" aria-label="Уменьшить шрифт">А−</button><button id="font-larger" aria-label="Увеличить шрифт">А+</button></div>
+</header>
+<main id="scenario">
+@@CONTENT@@
+<p class="footer">HTML собран из основного Markdown. После правок обновите его командой из README. Картинки открываются в отдельной вкладке без текста ведущего; у фотографий указаны автор и лицензия.</p>
+</main>
+</div>
+<script>
+'use strict';
+const reader = document.getElementById('scenario');
+const playerPage = 'Блэк-Крик_экран.html';
+const assetPattern = /^assets\/(?:illustrations\/[a-z0-9-]+\.png|photos\/[a-z0-9-]+\.jpe?g)$/i;
+const playerHref = src => playerPage + '?image=' + encodeURIComponent(src);
+reader.querySelectorAll('a[href]').forEach(link => {
+  const src = link.getAttribute('href');
+  if (assetPattern.test(src)) {link.href = playerHref(src);link.target = '_blank';link.rel = 'noopener';}
+});
+reader.querySelectorAll('img').forEach(img => {
+  const src = img.getAttribute('src');
+  img.loading = 'lazy';img.decoding = 'async';
+  if (!assetPattern.test(src)) return;
+  const link = document.createElement('a');link.href = playerHref(src);link.target = '_blank';link.rel = 'noopener';link.className = 'image-link';link.setAttribute('aria-label', 'Показать изображение: ' + img.alt);
+  img.parentNode.insertBefore(link, img);link.appendChild(img);
+});
+reader.querySelectorAll('table').forEach(table => {const wrap = document.createElement('div');wrap.className = 'table-scroll';table.before(wrap);wrap.appendChild(table);});
+const cast = [['Элайджа Уорд','npc-elijah'],['Сара Уорд','npc-sara'],['Дэниел Уорд','npc-daniel'],['Эвелин Мур','npc-evelyn'],['Гарри Уокер','npc-harry'],['Мэгги Холл','npc-maggie'],['Уолтер Бриггс','npc-walter'],['Роберт Хейз','npc-hayes'],['Томас Рид','npc-reed'],['Сэмюэл Кларк','npc-clark'],['Фрэнк Дойл','npc-frank'],['Рик Моррисон','npc-rick'],['Майкл Тернер','npc-michael'],['Марк Эллис','npc-mark'],['Хелен Прайс','npc-helen'],['Билл Роуэн','npc-bill'],['Джейк','npc-jake']];
+function navLink(parent, title, id, className='') {const a=document.createElement('a');a.href='#'+id;a.textContent=title;a.className=className;parent.appendChild(a);}
+cast.forEach(([title,id]) => navLink(document.getElementById('cast-nav'),title,id));
+reader.querySelectorAll('h1,h2,h3').forEach(heading => {
+  const previous=heading.previousElementSibling;
+  const explicit=previous && previous.querySelector('a[id]');
+  const id=explicit ? explicit.id : heading.id;
+  if(id) navLink(document.getElementById('outline-nav'),heading.textContent,id,'outline-link');
+});
+const search=document.getElementById('nav-search');
+search.addEventListener('input',()=>{const query=search.value.trim().toLocaleLowerCase('ru');document.querySelectorAll('.sidebar nav a').forEach(a=>{a.hidden=!!query&&!a.textContent.toLocaleLowerCase('ru').includes(query);});document.querySelectorAll('.sidebar details').forEach(d=>{if(query)d.open=true;});});
+function activeLink(){const hash=location.hash||'#gm-screen';document.querySelectorAll('.sidebar a[href^="#"]').forEach(a=>{const active=a.getAttribute('href')===hash;a.classList.toggle('is-current',active);if(active)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current');});}
+addEventListener('hashchange',activeLink);activeLink();
+const menu=document.getElementById('menu-button');
+function closeMenu(){document.body.classList.remove('menu-open');menu.setAttribute('aria-expanded','false');}
+menu.addEventListener('click',()=>{const open=document.body.classList.toggle('menu-open');menu.setAttribute('aria-expanded',String(open));});
+document.querySelectorAll('.sidebar a').forEach(a=>a.addEventListener('click',closeMenu));
+addEventListener('keydown',event=>{if(event.key==='Escape')closeMenu();});
+let fontSize=17;try{const saved=Number(localStorage.getItem('blackcreek-font'));if(saved>=14&&saved<=23)fontSize=saved;}catch{}
+function setFont(delta){fontSize=Math.max(14,Math.min(23,fontSize+delta));document.documentElement.style.setProperty('--reading-size',fontSize+'px');try{localStorage.setItem('blackcreek-font',String(fontSize));}catch{}}
+document.getElementById('font-smaller').addEventListener('click',()=>setFont(-1));document.getElementById('font-larger').addEventListener('click',()=>setFont(1));setFont(0);
+</script>
+</body>
+</html>

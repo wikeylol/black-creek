@@ -1,0 +1,14 @@
+tmp/
+dist/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+# Personal ChatGPT exports are local context, not publication material.
+ПЕРЕПИСКА_ПОЛНАЯ.md
+conversations.json
+chat.html
+*.zip

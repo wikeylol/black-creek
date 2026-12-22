@@ -1,0 +1,694 @@
+{
+  "query": {
+    "pages": {
+      "21178171": {
+        "pageid": 21178171,
+        "ns": 6,
+        "title": "File:New-river-gorge-wv-mountains - West Virginia - ForestWander.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 8858847,
+            "width": 5616,
+            "height": 3744,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg/1920px-New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1600,
+            "thumbheight": 1067,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg/3840px-New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg/1920px-New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1600,
+              "height": 1067,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg/3840px-New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:New-river-gorge-wv-mountains_-_West_Virginia_-_ForestWander.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21178171",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-09-08 16:01:45",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "New-river-gorge-wv-mountains - West Virginia - ForestWander",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Mountains of West Virginia|Taken with Canon EOS 5D Mark II|Canyons|Files from external sources with reviewed licenses|New River Gorge National Park and Preserve|Items with VRTS permission confirmed|Bot-uploaded files from Forestwander Nature Photography|Sky over West Virginia|Bot-uploaded files from Forestwander Nature Photography needing review|Forested landscapes of West Virginia (exterior)",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "New River Gorge Wv Mountains",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2009-05-02",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.forestwander.com/2009/05/new-river-gorge-wv-mountains/\">http://www.forestwander.com/2009/05/new-river-gorge-wv-mountains/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:ForestWander\" title=\"User:ForestWander\">ForestWander</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This file, which was originally posted to\n<a rel=\"nofollow\" class=\"external free\" href=\"http://www.forestwander.com/website-terms/\">http://www.forestwander.com/website-terms/</a>, was reviewed on 3 July 2012 by <a href=\"//commons.wikimedia.org/wiki/Commons:License_review#Reviewers\" title=\"Commons:License review\">reviewer</a> <b><a href=\"//commons.wikimedia.org/wiki/User:Lymantria\" title=\"User:Lymantria\">Lymantria</a></b>, who confirmed that it was available there under the stated license on that date.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0 us",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0 us",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.ForestWander.com\">http://www.ForestWander.com</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0-us",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "51533142": {
+        "pageid": 51533142,
+        "ns": 6,
+        "title": "File:The Kultur House in tiny Helvetia, once a Swiss colony in Randolph County, West Virginia LCCN2015634429.tif",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 301966672,
+            "width": 8688,
+            "height": 5792,
+            "pagecount": 1,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif/lossy-page1-1920px-The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1600,
+            "thumbheight": 1067,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif/lossy-page1-3840px-The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif/lossy-page1-1920px-The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1600,
+              "height": 1067,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif/lossy-page1-3840px-The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/The_Kultur_House_in_tiny_Helvetia%2C_once_a_Swiss_colony_in_Randolph_County%2C_West_Virginia_LCCN2015634429.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Kultur_House_in_tiny_Helvetia,_once_a_Swiss_colony_in_Randolph_County,_West_Virginia_LCCN2015634429.tif",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/51533142",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-09-19 08:46:38",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Kultur House in tiny Helvetia, once a Swiss colony in Randolph County, West Virginia LCCN2015634429",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Taken with Canon EOS 5DS R|Images from the Library of Congress|PD-Highsmith|Helvetia, West Virginia|Images uploaded by Fæ|Photographs by Carol M. Highsmith|Library of Congress-no known copyright restrictions|Files with coordinates missing SDC location of creation|West Virginia Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division|United States photographs taken on 2015-10-25",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "38.705362",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-80.202260",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<i>Title:</i> The Kultur House in tiny Helvetia, once a Swiss colony in Randolph County, West Virginia\n<p><i>Physical description:</i> 1 photograph : digital, tiff file, color.\n</p>\n<i>Notes:</i> Purchase; Carol M. Highsmith Photography, Inc.; 2015; (DLC/PP-2015:055).; Credit line: West Virginia Collection within the Carol M. Highsmith Archive, Library of Congress, Prints and Photographs Division.; Forms part of: West Virginia Collection within the Carol M. Highsmith Archive.; Title, date and keywords based on information provided by the photographer.; The building houses the Helvetia general store, post office, alpen lodge, and Fasnacht mask museum. The woodsy community was settled by a group of Swiss and German immigrants who came to the rugged, remote hills of West Virginia in 1869. Their numbers, in addition to farmers, included many craftsmen: stone masons, wagon and shoe makers, carpenters, as well as professionals such as a musician, a doctor, and a teacher. The isolated community is known today (in 2015) for maintaining Swiss traditions, food, and folkways.",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 25 October 2015, 15:25 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<p>Library of Congress\n</p>\n<ul><li><i>Catalog:</i> <a rel=\"nofollow\" class=\"external free\" href=\"http://lccn.loc.gov/2015634429\">http://lccn.loc.gov/2015634429</a></li>\n<li><i>Image download:</i> <a rel=\"nofollow\" class=\"external free\" href=\"https://cdn.loc.gov/master/pnp/highsm/34400/34413a.tif\">https://cdn.loc.gov/master/pnp/highsm/34400/34413a.tif</a></li>\n<li><i>Original url:</i> <a rel=\"nofollow\" class=\"external free\" href=\"http://hdl.loc.gov/loc.pnp/highsm.34413\">http://hdl.loc.gov/loc.pnp/highsm.34413</a></li></ul>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Carol_M._Highsmith\" class=\"extiw\" title=\"w:en:Carol M. Highsmith\"><span title=\"American photographer (born 1946)\">Carol M. Highsmith</span></a></bdi>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This image  is available from the United States <a href=\"//commons.wikimedia.org/wiki/Library_of_Congress\" title=\"Library of Congress\">Library of Congress</a>'s <a rel=\"nofollow\" class=\"external text\" href=\"//www.loc.gov/rr/print/\">Prints and Photographs division</a><br> under the digital ID <a rel=\"nofollow\" class=\"external text\" href=\"https://hdl.loc.gov/loc.pnp/highsm.34413\">highsm.34413</a>.<br><small>This tag does not indicate the copyright status of the attached work. <span style=\"white-space:nowrap\">A normal <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Copyright_tags\" title=\"Special:MyLanguage/Commons:Copyright tags\">copyright tag</a> is still required.</span> <span style=\"white-space:nowrap\">See <a href=\"//commons.wikimedia.org/wiki/Special:MyLanguage/Commons:Licensing\" title=\"Special:MyLanguage/Commons:Licensing\">Commons:Licensing</a>.</span></small>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "21355775": {
+        "pageid": 21355775,
+        "ns": 6,
+        "title": "File:Liberty Elm Diner aka Central Diner interior.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 524488,
+            "width": 1200,
+            "height": 801,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Liberty_Elm_Diner_aka_Central_Diner_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+            "thumbwidth": 1600,
+            "thumbheight": 1068,
+            "thumbattribs": {
+              "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Liberty_Elm_Diner_aka_Central_Diner_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1600,
+              "height": 1068
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Liberty_Elm_Diner_aka_Central_Diner_interior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Liberty_Elm_Diner_aka_Central_Diner_interior.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21355775",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2014-03-11 12:29:29",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Liberty Elm Diner aka Central Diner interior",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "WLM 2012 United States nominated|Taken with Panasonic Lumix DMC-LX3|Central Diner (Providence, Rhode Island)|Self-published work|National Register of Historic Places with known IDs|Images from Wiki Loves Monuments 2012|Building interiors in Rhode Island|Images from Wiki Loves Monuments 2012 in the United States|Images by kzirkel|July 2012 in Rhode Island|Restaurants in the United States photographed in 2012|United States photographs taken on 2012-07-20|2012 in Providence, Rhode Island|WLM 2012 United States reviewed|Lunch counters in the United States",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "41.791031",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-71.422558",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<a href=\"https://en.wikipedia.org/wiki/Central_Diner\" class=\"extiw\" title=\"en:Central Diner\">Central Diner interior</a>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 20 July 2012, 12:45:12",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:Kzirkel\" title=\"User:Kzirkel\">Kenneth C. Zirkel</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "21432294": {
+        "pageid": 21432294,
+        "ns": 6,
+        "title": "File:Beautiful-country-church - West Virginia - ForestWander.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 4529389,
+            "width": 5616,
+            "height": 3744,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg/1920px-Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1600,
+            "thumbheight": 1067,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg/3840px-Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg/1920px-Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1600,
+              "height": 1067,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg/3840px-Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Beautiful-country-church_-_West_Virginia_-_ForestWander.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/21432294",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2012-09-18 15:30:01",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Beautiful-country-church - West Virginia - ForestWander",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Wooden churches in West Virginia|Files from external sources with reviewed licenses|Items with VRTS permission confirmed|Bot-uploaded files from Forestwander Nature Photography|Gothic Revival churches in West Virginia|White churches in the United States|Churches in the United States photographed in 2010",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "Beautiful Country Church in Fall",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2010-10-29",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.forestwander.com/2010/10/beautiful-country-church-in-fall/\">http://www.forestwander.com/2010/10/beautiful-country-church-in-fall/</a>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/wiki/User:ForestWander\" title=\"User:ForestWander\">ForestWander</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "This file, which was originally posted to\n<a rel=\"nofollow\" class=\"external free\" href=\"http://www.forestwander.com/website-terms/\">http://www.forestwander.com/website-terms/</a>, was reviewed on 3 July 2012 by <a href=\"//commons.wikimedia.org/wiki/Commons:License_review#Reviewers\" title=\"Commons:License review\">reviewer</a> <b><a href=\"//commons.wikimedia.org/wiki/User:Lymantria\" title=\"User:Lymantria\">Lymantria</a></b>, who confirmed that it was available there under the stated license on that date.",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 3.0 us",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 3.0 us",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Attribution": {
+                "value": "<a rel=\"nofollow\" class=\"external free\" href=\"http://www.ForestWander.com\">http://www.ForestWander.com</a>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/3.0/us/deed.en",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-3.0-us",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "105745470": {
+        "pageid": 105745470,
+        "ns": 6,
+        "title": "File:The Trail to the Overlook (8d8c6b8d-c070-475f-867d-88f8ed52faf9).jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 2785120,
+            "width": 4032,
+            "height": 3024,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg/1920px-The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1600,
+            "thumbheight": 1200,
+            "responsiveUrls": {
+              "2": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg/3840px-The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg/1920px-The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1600,
+              "height": 1200,
+              "srcset": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg/3840px-The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/The_Trail_to_the_Overlook_%288d8c6b8d-c070-475f-867d-88f8ed52faf9%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:The_Trail_to_the_Overlook_(8d8c6b8d-c070-475f-867d-88f8ed52faf9).jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/105745470",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2021-05-23 14:22:36",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "The Trail to the Overlook",
+                "source": "commons-desc-page"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "PD US NPS|Files with coordinates missing SDC location of creation|Photographs taken on 2020-01-12|Images from NPGallery|Trails of New River Gorge National Park",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "GPSLatitude": {
+                "value": "38.049490",
+                "source": "commons-desc-page"
+              },
+              "GPSLongitude": {
+                "value": "-81.075675",
+                "source": "commons-desc-page"
+              },
+              "GPSMapDatum": {
+                "value": "WGS-84",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Artist": {
+                "value": "NPS photo/Dave Bieri",
+                "source": "commons-desc-page"
+              },
+              "ImageDescription": {
+                "value": "<p>trail through forest</p>\n<p>A gentle path winds through the forest offering no previews of the amazing view that awaits ahead.</p>\n<ul><li>Keywords: hiking; trail; New River Gorge; Long Point</li></ul>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "Taken on 12 January 2020",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<a rel=\"nofollow\" class=\"external text\" href=\"https://npgallery.nps.gov/\">NPGallery</a>",
+                "source": "commons-desc-page"
+              },
+              "Permission": {
+                "value": "<table class=\"licensetpl\" style=\"display:none\">\n<tbody><tr>\n<td><span class=\"licensetpl_short\">Public domain</span><span class=\"licensetpl_long\">Public domain</span><span class=\"licensetpl_link_req\">false</span><span class=\"licensetpl_attr_req\">false</span>\n</td></tr></tbody></table>\n<table style=\"width: 100%; clear: both; margin: 0.5em auto; background-color: var(--background-color-progressive-subtle, #f7f8ff); color: var(--color-base, #202122); border: var(--border-subtle, 2px solid #8888aa); border-spacing: 8px; padding: 0px;\" dir=\"ltr\" class=\"layouttemplate\" lang=\"en\">\n<tbody><tr>\n<td><span typeof=\"mw:File\"><span title=\"Public domain\"><img alt=\"Public domain\" src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/120px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"64\" height=\"64\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/PD-icon.svg/250px-PD-icon.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"196\" data-file-height=\"196\"></span></span>\n</td>\n<td><i>This image or media file contains material based on a work of a <a href=\"https://en.wikipedia.org/wiki/National_Park_Service\" class=\"extiw\" title=\"w:National Park Service\">National Park Service</a> employee, created as part of that person's official duties. As a <a href=\"https://en.wikipedia.org/wiki/Work_of_the_United_States_Government\" class=\"extiw\" title=\"w:Work of the United States Government\">work</a> of the <a href=\"https://en.wikipedia.org/wiki/Federal_Government_of_the_United_States\" class=\"extiw\" title=\"w:Federal Government of the United States\">U.S. federal government</a>, such work is in the <b><a href=\"https://en.wikipedia.org/wiki/public_domain\" class=\"extiw\" title=\"w:public domain\">public domain</a></b> in the United States. See the <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/\">NPS website</a> and <a rel=\"nofollow\" class=\"external text\" href=\"https://www.nps.gov/aboutus/disclaimer.htm\">NPS copyright policy</a> for more information.</i>\n</td>\n<td><figure class=\"mw-halign-right\" typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/60px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"52\" height=\"68\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/120px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span><figcaption></figcaption></figure>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseShortName": {
+                "value": "Public domain",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Public domain",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "false",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Copyrighted": {
+                "value": "False",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "pd",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      },
+      "51480876": {
+        "pageid": 51480876,
+        "ns": 6,
+        "title": "File:Conveyor to Coal Tipple, Nuttallburg.jpg",
+        "imagerepository": "local",
+        "imageinfo": [
+          {
+            "size": 598641,
+            "width": 2048,
+            "height": 1359,
+            "thumburl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Conveyor_to_Coal_Tipple%2C_Nuttallburg.jpg/1920px-Conveyor_to_Coal_Tipple%2C_Nuttallburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+            "thumbwidth": 1600,
+            "thumbheight": 1062,
+            "responsiveUrls": {
+              "2": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Conveyor_to_Coal_Tipple%2C_Nuttallburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+            },
+            "thumbattribs": {
+              "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Conveyor_to_Coal_Tipple%2C_Nuttallburg.jpg/1920px-Conveyor_to_Coal_Tipple%2C_Nuttallburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+              "decoding": "async",
+              "loading": "lazy",
+              "width": 1600,
+              "height": 1062,
+              "srcset": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Conveyor_to_Coal_Tipple%2C_Nuttallburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled 2x"
+            },
+            "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Conveyor_to_Coal_Tipple%2C_Nuttallburg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Conveyor_to_Coal_Tipple,_Nuttallburg.jpg",
+            "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/51480876",
+            "extmetadata": {
+              "DateTime": {
+                "value": "2016-09-17 19:24:49",
+                "source": "mediawiki-metadata",
+                "hidden": ""
+              },
+              "ObjectName": {
+                "value": "Conveyor to Coal Tipple, Nuttallburg",
+                "source": "mediawiki-metadata"
+              },
+              "CommonsMetadataExtension": {
+                "value": 1.2,
+                "source": "extension",
+                "hidden": ""
+              },
+              "Categories": {
+                "value": "Nuttall Coal Mine Conveyor|Self-published work|National Register of Historic Places with known IDs|Images from Wiki Loves Monuments 2016|Uploaded via Campaign:wlm-us|December 2015 in West Virginia|Images from Wiki Loves Monuments 2016 in the United States|WLM 2016 United States unreviewed|Images from Wiki Loves Monuments 2016 in West Virginia",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "Assessments": {
+                "value": "",
+                "source": "commons-categories",
+                "hidden": ""
+              },
+              "ImageDescription": {
+                "value": "<table cellspacing=\"0\" style=\"text-align: left; color: inherit; background: var(--background-color-neutral-subtle,#f9f9f9); border:4px solid #b28000; solid #bbb; margin: 1px;\" class=\"layouttemplate\" lang=\"en\" dir=\"auto\">\n<tbody><tr>\n<td style=\"width:22px; height:22px;\"><span typeof=\"mw:File\"><span><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/20px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail\" decoding=\"async\" loading=\"lazy\" width=\"20\" height=\"26\" class=\"mw-file-element\" srcset=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Logo_of_the_United_States_National_Park_Service.svg/40px-Logo_of_the_United_States_National_Park_Service.svg.png?utm_source=commons.wikimedia.org&amp;utm_campaign=parser&amp;utm_content=thumbnail 2x\" data-file-width=\"553\" data-file-height=\"720\"></span></span>\n</td>\n<td style=\"font-size: 8pt; padding: 1pt 5pt 1pt 1pt; line-height: 1.4;\">\n<p>This is an image of a place or building that is listed on the <a href=\"https://en.wikipedia.org/wiki/National_Register_of_Historic_Places\" class=\"extiw\" title=\"en:National Register of Historic Places\">National Register of Historic Places</a> in the <a href=\"https://en.wikipedia.org/wiki/USA\" class=\"extiw\" title=\"en:USA\">United States of America</a>. Its reference number is <span class=\"plainlinks\"><a rel=\"nofollow\" class=\"external text\" href=\"https://npgallery.nps.gov/AssetDetail/NRIS/07000846\">07000846</a></span> (<a class=\"external text\" href=\"https://tools.wmflabs.org/hub/P649:07000846?site=wikidata\">Wikidata</a>).<br>\n</p>\n</td></tr></tbody></table>",
+                "source": "commons-desc-page"
+              },
+              "DateTimeOriginal": {
+                "value": "2015-12-04",
+                "source": "commons-desc-page"
+              },
+              "Credit": {
+                "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                "source": "commons-desc-page"
+              },
+              "Artist": {
+                "value": "<a href=\"//commons.wikimedia.org/w/index.php?title=User:Bestbudbrian&amp;action=edit&amp;redlink=1\" class=\"new\" title=\"User:Bestbudbrian (page does not exist)\">Bestbudbrian</a>",
+                "source": "commons-desc-page"
+              },
+              "LicenseShortName": {
+                "value": "CC BY-SA 4.0",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "UsageTerms": {
+                "value": "Creative Commons Attribution-Share Alike 4.0",
+                "source": "commons-desc-page"
+              },
+              "AttributionRequired": {
+                "value": "true",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "LicenseUrl": {
+                "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                "source": "commons-desc-page"
+              },
+              "Copyrighted": {
+                "value": "True",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "Restrictions": {
+                "value": "",
+                "source": "commons-desc-page",
+                "hidden": ""
+              },
+              "License": {
+                "value": "cc-by-sa-4.0",
+                "source": "commons-templates",
+                "hidden": ""
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
