@@ -58,7 +58,7 @@ blockquote.check-block{border-left:5px solid #2c668e;background:#edf5fa;color:#2
 'use strict';
 const reader = document.getElementById('scenario');
 const playerPage = 'Блэк-Крик_экран.html';
-const assetPattern = /^assets\/(?:illustrations\/[a-z0-9-]+\.png|photos\/[a-z0-9-]+\.jpe?g)$/i;
+const assetPattern = /^assets\/(?:illustrations\/[a-z0-9-]+\.png|photos\/[a-z0-9-]+\.jpe?g|maps\/[a-z0-9-]+\.svg)$/i;
 const playerHref = src => playerPage + '?image=' + encodeURIComponent(src);
 reader.querySelectorAll('a[href]').forEach(link => {
   const src = link.getAttribute('href');

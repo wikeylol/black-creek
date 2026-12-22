@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">ОКРЕСТНОСТИ БЛЭК-КРИКА</title><desc id="desc">Расстояния по дорогам от центра города · схема не в масштабе</desc>
+<defs><pattern id="trees" width="84" height="76" patternUnits="userSpaceOnUse"><path d="M20 12l-11 21h7l-12 19h32L24 33h7Z M62 40l-9 17h6l-10 15h27L66 57h5Z" fill="#315647" opacity=".33"/></pattern></defs>
+<style>text{font-family:Arial,"DejaVu Sans",sans-serif;fill:#263e35}.muted{fill:#61746a}.road-label{fill:#755b36;font-weight:700;letter-spacing:1px}.small{fill:#65756b}.water{fill:none;stroke:#699fa3;stroke-width:14;opacity:.65}.road{fill:none;stroke:#c4ad7c;stroke-width:38;stroke-linejoin:round;stroke-linecap:round}.center{fill:none;stroke:#f8f0d7;stroke-width:2;stroke-dasharray:10 12}.walk{fill:none;stroke:#d0c4a6;stroke-width:8}.route{fill:none;stroke:#9b4e3b;stroke-width:5;stroke-dasharray:9 7}.pin{fill:#a73e36;stroke:#fff8e9;stroke-width:4}</style>
+<rect width="1200" height="860" fill="#edf0df"/><rect y="165" width="1200" height="610" fill="url(#trees)"/>
+<rect width="1200" height="155" fill="#183b32"/>
+<text x="44" y="61" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="3" style="fill:#fff8e9">ОКРЕСТНОСТИ БЛЭК-КРИКА</text>
+<text x="44" y="96" font-family="Arial,sans-serif" font-size="18" style="fill:#d6e1d1">Расстояния по дорогам от центра города · схема не в масштабе</text>
+<text x="44" y="133" font-family="Arial,sans-serif" font-size="19" font-weight="700" style="fill:#f4c59c">СЕЙЧАС: Старая шахта</text>
+<path d="M1070 191L920 230L860 280L780 370Q720 480 830 570L885 680" class="road"/>
+<path d="M1070 191L920 230L860 280L780 370Q720 480 830 570L885 680" class="center"/>
+<path d="M838 590Q660 690 470 575L360 540" class="road"/>
+<text x="585" y="190" font-size="20" class="" text-anchor="start">М · встреча с мальчиком</text>
+<text x="585" y="214" font-size="16" class="" text-anchor="start">500 м за северным съездом</text>
+<text x="910" y="289" font-size="19" class="" text-anchor="start">N · северный съезд</text>
+<text x="910" y="312" font-size="17" class="" text-anchor="start">12 км от центра</text>
+<rect x="806" y="654" width="198" height="65" rx="10" fill="#f9f3df" stroke="#75866c" stroke-width="2"/>
+<text x="905" y="682" font-size="24" class="" text-anchor="middle">БЛЭК-КРИК</text>
+<text x="905" y="706" font-size="17" class="" text-anchor="middle">три улицы</text>
+<path d="M322 539l38-35 38 35v37h-76Z" fill="#747b68"/>
+<text x="355" y="613" font-size="22" class="" text-anchor="middle">Старая шахта</text>
+<text x="355" y="639" font-size="17" class="" text-anchor="middle">3 км к северо-западу от центра</text>
+<text x="580" y="690" font-size="17" class="" text-anchor="middle">Отдельная подъездная дорога</text>
+<circle cx="360" cy="540" r="47" fill="#bc493b" opacity=".14"/><circle cx="360" cy="540" r="39" fill="none" stroke="#a73e36" stroke-width="5"/><path class="pin" d="M360 505l-13-25h26Z"/>
+<rect y="776" width="1200" height="84" fill="#e3e6d3"/>
+<text x="42" y="810" font-size="17" class="" text-anchor="start">Названия мест не означают, что герои уже знают происходящее там.</text>
+<text x="42" y="840" font-size="16" class="muted" text-anchor="start">Схема не в масштабе · красная отметка — место текущего эпизода</text>
+</svg>

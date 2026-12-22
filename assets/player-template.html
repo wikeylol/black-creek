@@ -14,7 +14,7 @@ const src=new URLSearchParams(location.search).get('image');
 const photoCredits=@@PHOTO_CREDITS@@;
 const photo=photoCredits.find(item=>item.file===src);
 const image=document.getElementById('picture');const message=document.getElementById('message');const controls=document.getElementById('controls');
-if(src&&(/^assets\/illustrations\/[a-z0-9-]+\.png$/i.test(src)||photo)){
+if(src&&(/^assets\/(?:illustrations\/[a-z0-9-]+\.png|maps\/[a-z0-9-]+\.svg)$/i.test(src)||photo)){
   image.onload=()=>{image.hidden=false;message.hidden=true;controls.hidden=false;if(photo){document.getElementById('credit').hidden=false;document.body.classList.add('has-credit');}};
   image.onerror=()=>{message.textContent='Изображение не найдено. Сохраните папку assets рядом с HTML-файлом.';};
   image.src=src;

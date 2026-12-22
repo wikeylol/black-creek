@@ -1,0 +1,57 @@
+[
+  {
+    "file": "assets/maps/town-overview.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-arrival.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-diner.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-radio.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-church.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-wards.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-workshop.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/region-road.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/region-pickup.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/region-caves.svg",
+    "kind": "location-map",
+    "revealsCavePassage": true
+  },
+  {
+    "file": "assets/maps/region-mine.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  }
+]

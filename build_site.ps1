@@ -20,7 +20,7 @@ $bcPublicFiles = @(
 foreach ($bcFile in $bcPublicFiles) {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot $bcFile) -Destination $bcSite
 }
-foreach ($bcDirectory in @('assets/illustrations', 'assets/photos', 'archive')) {
+foreach ($bcDirectory in @('assets/illustrations', 'assets/photos', 'assets/maps', 'archive')) {
     $bcDestination = Join-Path $bcSite $bcDirectory
     New-Item -ItemType Directory -Path $bcDestination -Force | Out-Null
     Copy-Item -Path (Join-Path $PSScriptRoot "$bcDirectory/*") -Destination $bcDestination -Recurse

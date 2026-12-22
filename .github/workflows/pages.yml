@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - name: Rebuild location maps
+        run: python3 -X utf8 -B build_maps.py
       - name: Build reader and site
         shell: pwsh
         run: ./build_site.ps1

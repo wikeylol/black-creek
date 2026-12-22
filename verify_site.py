@@ -42,9 +42,9 @@ def main():
     # The image screen constructs its URL in JavaScript, so verify the whole gallery too.
     import json
     source = Path(__file__).parent
-    for folder in ('illustrations', 'photos'):
+    for folder in ('illustrations', 'photos', 'maps'):
         for asset in (source / 'assets' / folder).iterdir():
-            if asset.suffix.lower() in ('.png', '.jpg', '.jpeg'):
+            if asset.suffix.lower() in ('.png', '.jpg', '.jpeg', '.svg'):
                 assert (root / 'assets' / folder / asset.name).is_file(), asset.name
     for photo in json.loads((root / 'assets/photos/manifest.json').read_text(encoding='utf-8')):
         assert (root / photo['file']).is_file(), photo['file']
