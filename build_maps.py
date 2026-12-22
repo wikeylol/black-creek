@@ -59,7 +59,7 @@ def town(current=None):
           '<path d="M65 230Q15 305 100 420H1110 M380 205V697 M850 205V697" class="center"/>',
           '<path d="M0 730Q150 690 300 735T600 730T900 735T1200 710" class="water"/>',
           text(67, 202, 'К северной дороге', 17), text(67, 224, 'и развилке к шахте', 17),
-          text(480, 404, 'ГЛАВНАЯ УЛИЦА · 600 м', 17, 'road-label'),
+          text(450, 404, 'ГЛАВНАЯ УЛИЦА · 600 м', 17, 'road-label'),
           '<g transform="translate(402 640) rotate(-90)">' + text(0, 0, 'ЦЕРКОВНЫЙ ПЕРЕУЛОК · 300 м', 17, 'road-label') + '</g>',
           '<g transform="translate(829 650) rotate(-90)">' + text(0, 0, 'СОСНОВАЯ УЛИЦА · 350 м', 17, 'road-label') + '</g>',
           '<path d="M1137 235v-49l-9 15m9-15 9 15" fill="none" stroke="#263e35" stroke-width="3"/>', text(1137, 177, 'С', 20, anchor='middle')]

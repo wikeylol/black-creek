@@ -12,7 +12,7 @@
 <path d="M0 730Q150 690 300 735T600 730T900 735T1200 710" class="water"/>
 <text x="67" y="202" font-size="17" class="" text-anchor="start">К северной дороге</text>
 <text x="67" y="224" font-size="17" class="" text-anchor="start">и развилке к шахте</text>
-<text x="480" y="404" font-size="17" class="road-label" text-anchor="start">ГЛАВНАЯ УЛИЦА · 600 м</text>
+<text x="450" y="404" font-size="17" class="road-label" text-anchor="start">ГЛАВНАЯ УЛИЦА · 600 м</text>
 <g transform="translate(402 640) rotate(-90)"><text x="0" y="0" font-size="17" class="road-label" text-anchor="start">ЦЕРКОВНЫЙ ПЕРЕУЛОК · 300 м</text></g>
 <g transform="translate(829 650) rotate(-90)"><text x="0" y="0" font-size="17" class="road-label" text-anchor="start">СОСНОВАЯ УЛИЦА · 350 м</text></g>
 <path d="M1137 235v-49l-9 15m9-15 9 15" fill="none" stroke="#263e35" stroke-width="3"/>
