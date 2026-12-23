@@ -38,6 +38,43 @@ class StoryTests(unittest.TestCase):
                        'не разыгрывает амнезию', 'Я считаю, что мой сын — бог'):
             self.assertIn(phrase, DOC)
 
+    def test_first_night_and_early_warning(self):
+        evening, morning = DOC.split('## 3. Другой местный', 1)
+        for phrase in ('оба колена сбиты', 'Первым делом просит воды', 'Первое знакомство с Биллом',
+                       'Билл уже ушёл', 'Осматривает RV только с разрешения', 'отпусти людей',
+                       'отдельно спрашивает водителя и пассажира'):
+            self.assertIn(phrase, evening)
+        self.assertIn('Если уже говорили ночью', morning)
+        self.assertNotIn('Я считаю, что мой сын — бог', evening)
+
+    def test_radio_is_a_family_request(self):
+        for phrase in ('Рик Моррисон, мой брат', 'сама открывает дом Рика',
+                       'Двое соседей уехали на запад', 'повторный визит не создаёт нового сигнала'):
+            self.assertIn(phrase, DOC)
+        self.assertEqual(DOC.count('SOS… Майкл Тернер'), 1)
+        for phrase in ('Вот запасной ключ', 'Мэгги даст', 'запасной ключ к радио'):
+            self.assertNotIn(phrase, DOC)
+
+    def test_oath_and_informed_choice(self):
+        self.assertNotIn('хозяина шахты', DOC)
+        self.assertIn('никогда этого обета не давали', DOC)
+        scene = DOC.split('## 4. Церковь', 1)[1].split('## 5. Решение', 1)[0]
+        self.assertLess(scene.index('Фрэнк Дойл зашёл'), scene.index('мой сын — бог'))
+        self.assertLess(scene.index('Щита не станет'), scene.index('Что нужно произнести?'))
+        self.assertIn('он сам дочитывает последнюю строку', scene)
+
+    def test_either_ending_has_a_cost(self):
+        for phrase in ('id="family-plan"', 'Не устраивай нападение за отказ',
+                       'фрагмент остаётся в мальчике', 'больше не служит проводником',
+                       'Город лишился Щита', 'не вызывают немедленного нападения'):
+            self.assertIn(phrase, DOC)
+
+    def test_voices_do_not_force_or_complete_the_last_response(self):
+        scene = DOC.split('id="chant-scene"', 1)[1].split('id="avatar-reveal"', 1)[0]
+        self.assertEqual(re.findall(r'^\| (\d+) \|', scene, re.M), ['1', '3', '5'])
+        for phrase in ('Сара, уведи его отсюда', 'До шестого ответа', 'не считаются ответами'):
+            self.assertIn(phrase, scene)
+
     def test_road_and_caves_are_real_and_night(self):
         for phrase in ('Солнце уже село', '600 м', '400 м', 'доступен исследованию сразу',
                        'Обнаружение тела не наступает в момент выезда'):
