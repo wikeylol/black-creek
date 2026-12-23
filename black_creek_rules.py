@@ -6,12 +6,9 @@ import re
 SCENARIO = Path(__file__).with_name('Блэк-Крик_сценарий.md')
 PARAMETERS = {
     'Полных раундов чтения': 'target',
-    'Взрослых отвечающих': 'responders',
-    'Полных раундов разрыва': 'break_rounds',
+    'Взрослых чужаков для ответов': 'responders',
     'Близость к чтецу, клетки': 'range_cells',
     'Подготовка и путь Марка, минуты': 'police_travel_minutes',
-    'Начало окна, минуты от T0': 'window_start',
-    'Конец окна, минуты от T0': 'window_end',
 }
 
 
@@ -19,11 +16,8 @@ PARAMETERS = {
 class Rules:
     target: int
     responders: int
-    break_rounds: int
     range_cells: int
     police_travel_minutes: int
-    window_start: int
-    window_end: int
 
 
 def load_rules(path=SCENARIO):
@@ -35,11 +29,6 @@ def load_rules(path=SCENARIO):
             raise ValueError(f'Expected one numeric row: {label}')
         values[key] = int(found[0])
     return Rules(**values)
-
-
-def in_activation_window(hour, *, rules=None):
-    rules = rules or load_rules()
-    return rules.window_start <= hour * 60 < rules.window_end
 
 
 def father_search_location(hour, *, route_received_at=None, route_open=True, rules=None):
@@ -56,7 +45,9 @@ def father_search_location(hour, *, route_received_at=None, route_open=True, rul
 @dataclass
 class Person:
     name: str
+    bound: bool = True  # The oath also determines who sees the book's text.
     adult: bool = True
+    informed: bool = True
     conscious: bool = True
     near: bool = True
     hears: bool = True
@@ -67,18 +58,17 @@ class Person:
     @property
     def can_chant(self):
         return all((self.adult, self.conscious, self.near, self.hears,
-                    self.willing, self.knows, self.acted))
+                    self.willing, self.informed, self.knows, self.acted))
 
 
 @dataclass
 class Ritual:
     rules: Rules = field(default_factory=load_rules)
     reader: Person = field(default_factory=lambda: Person('Рид'))
-    responders: list = field(default_factory=lambda: [Person('Сара'), Person('Кларк')])
+    responders: list = field(default_factory=list)
     conductor: Person = field(default_factory=lambda: Person('Элайджа', adult=False))
     phase: str = 'ожидание'
     progress: int = 0
-    broken_rounds: int = 0
     elapsed: int = 0
     shield: bool = True
     interrupted: bool = False
@@ -89,14 +79,14 @@ class Ritual:
         child = self.conductor
         if not (child.conscious and child.near and child.hears):
             return False
-        if self.reader.name == child.name or not self.reader.can_chant:
+        if not self.reader.bound or self.reader.name == child.name or not self.reader.can_chant:
             return False
-        voices = {p.name for p in self.responders if p.can_chant
+        voices = {p.name for p in self.responders if not p.bound and p.can_chant
                   and p.name not in (self.reader.name, child.name)}
         return len(voices) >= self.rules.responders
 
-    def activate(self, hour=45):
-        if self.phase != 'ожидание' or not self.ready or not in_activation_window(hour, rules=self.rules):
+    def activate(self):
+        if self.phase != 'ожидание' or not self.ready:
             return False
         self.phase = 'чтение'
         return True
@@ -111,24 +101,17 @@ class Ritual:
             self.interrupt()
         self.reader = person
 
-    def finish_round(self, *, full_break=True):
-        """full_break states whether missing conditions lasted this entire round.
-
-        A momentary interruption resets progress but cannot invent two complete
-        rounds without participation. The caller must track actual actions/timing.
-        """
+    def finish_round(self):
+        """A break ends this attempt. A new reading can start from zero immediately."""
         if self.phase != 'чтение':
             return
         self.elapsed += 1
-        if self.ready and not self.interrupted:
+        if not self.ready or self.interrupted:
+            self.progress = 0
+            self.phase = 'ожидание'
+        else:
             self.progress += 1
-            self.broken_rounds = 0
             if self.progress >= self.rules.target:
                 self.phase = 'выход'
                 self.shield = False
-        else:
-            self.progress = 0
-            self.broken_rounds = self.broken_rounds + 1 if not self.ready and full_break else 0
-            if self.broken_rounds >= self.rules.break_rounds:
-                self.phase = 'сорван'
         self.interrupted = False

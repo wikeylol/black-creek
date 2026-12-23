@@ -1,15 +1,19 @@
-"""Boundary tests for spoken ritual 3.4. No equipment or combat simulation."""
+"""Boundary tests for spoken ritual 3.5. No equipment or combat simulation."""
 import unittest
 from black_creek_rules import Ritual, Person, load_rules, father_search_location
+
+
+def with_guests():
+    return Ritual(responders=[Person('Алекс', bound=False), Person('Нора', bound=False)])
 
 
 class SpokenRitualTests(unittest.TestCase):
     def test_parameters_come_from_canon(self):
         r = load_rules()
-        self.assertEqual((r.target, r.responders, r.break_rounds, r.range_cells), (6, 2, 2, 6))
+        self.assertEqual((r.target, r.responders, r.range_cells), (6, 2, 6))
 
     def test_release_on_sixth_round_and_shield_falls(self):
-        r = Ritual()
+        r = with_guests()
         self.assertTrue(r.activate())
         for _ in range(5):
             r.finish_round()
@@ -18,102 +22,110 @@ class SpokenRitualTests(unittest.TestCase):
         self.assertEqual((r.progress, r.phase, r.shield), (6, 'выход', False))
 
     def test_reader_needs_each_required_human_condition(self):
-        for attr in ('adult', 'conscious', 'near', 'hears', 'willing', 'knows', 'acted'):
+        for attr in ('adult', 'conscious', 'near', 'hears', 'willing', 'informed', 'knows', 'acted'):
             with self.subTest(condition=attr):
-                r = Ritual()
+                r = with_guests()
                 setattr(r.reader, attr, False)
                 self.assertFalse(r.activate())
 
     def test_two_distinct_responders_are_required(self):
-        r = Ritual(responders=[Person('Сара'), Person('Сара'), Person('Рид'), Person('Элайджа')])
+        r = Ritual(responders=[Person(name, bound=False) for name in ('Алекс', 'Алекс', 'Рид', 'Элайджа')])
         self.assertFalse(r.activate())
 
     def test_inactive_responder_is_not_counted(self):
-        for attr in ('adult', 'conscious', 'near', 'hears', 'willing', 'knows', 'acted'):
+        for attr in ('adult', 'conscious', 'near', 'hears', 'willing', 'informed', 'knows', 'acted'):
             with self.subTest(condition=attr):
-                r = Ritual()
+                r = with_guests()
                 setattr(r.responders[0], attr, False)
                 self.assertFalse(r.activate())
 
     def test_third_responder_can_replace_missing_voice(self):
-        r = Ritual()
+        r = with_guests()
         r.responders[0].willing = False
-        r.responders.append(Person('Хранитель'))
+        r.responders.append(Person('Бет', bound=False))
         self.assertTrue(r.activate())
 
     def test_child_must_be_present_conscious_and_hear(self):
         for attr in ('conscious', 'near', 'hears'):
-            r = Ritual()
+            r = with_guests()
             setattr(r.conductor, attr, False)
             self.assertFalse(r.activate())
 
     def test_child_is_not_required_to_read_or_understand_spell(self):
-        r = Ritual()
+        r = with_guests()
         r.conductor.knows = r.conductor.acted = False
         self.assertTrue(r.activate())
 
-    def test_transient_interruption_resets_without_full_round_credit(self):
-        r = Ritual()
+    def test_no_guests_no_ritual(self):
+        self.assertFalse(Ritual().activate())
+        r = Ritual(responders=[Person(name) for name in ('Сара', 'Кларк', 'Билл', 'Охранник')])
+        self.assertFalse(r.activate())
+        r.responders.append(Person('Алекс', bound=False))
+        self.assertFalse(r.activate())
+
+    def test_unbound_reader_cannot_petition(self):
+        r = with_guests()
+        r.reader = Person('Эмма', bound=False)
+        self.assertFalse(r.activate())
+
+    def test_last_moment_refusal_cannot_be_replaced_by_local(self):
+        r = with_guests()
+        r.responders.append(Person('Кларк'))
+        self.assertTrue(r.activate())
+        for _ in range(5):
+            r.finish_round()
+        r.responders[0].willing = False
+        r.finish_round()
+        self.assertEqual((r.phase, r.progress, r.shield), ('ожидание', 0, True))
+        self.assertFalse(r.activate())
+
+    def test_interruption_requires_six_new_rounds(self):
+        r = with_guests()
         r.activate()
         r.finish_round()
         r.interrupt()
         r.finish_round()
-        self.assertEqual((r.progress, r.broken_rounds, r.phase), (0, 0, 'чтение'))
-        r.finish_round()
-        self.assertEqual(r.progress, 1)
-
-    def test_two_full_rounds_without_child_stop_and_lock_attempt(self):
-        r = Ritual()
-        r.activate()
-        r.finish_round()
-        r.conductor.near = False
-        r.finish_round()
-        self.assertEqual((r.phase, r.progress), ('чтение', 0))
-        r.finish_round()
-        self.assertEqual((r.phase, r.shield), ('сорван', True))
-        r.conductor.near = True
-        self.assertFalse(r.activate())
-
-    def test_missing_voice_and_missing_reader_stop_too(self):
-        for role in ('reader', 'responder'):
-            r = Ritual()
-            r.activate()
-            p = r.reader if role == 'reader' else r.responders[0]
-            p.willing = False
+        self.assertEqual((r.progress, r.phase), (0, 'ожидание'))
+        self.assertTrue(r.activate())
+        for _ in range(5):
             r.finish_round()
-            r.finish_round()
-            self.assertEqual(r.phase, 'сорван')
+        self.assertTrue(r.shield)
+        r.finish_round()
+        self.assertFalse(r.shield)
 
-    def test_partial_absence_does_not_count_as_whole_round(self):
-        r = Ritual()
-        r.activate()
-        r.conductor.near = False
-        r.finish_round(full_break=False)
-        self.assertEqual(r.broken_rounds, 0)
-        r.finish_round()
-        self.assertEqual(r.broken_rounds, 1)
+    def test_missing_participants_end_attempt(self):
+        for role in ('reader', 'responder', 'child'):
+            with self.subTest(role=role):
+                r = with_guests()
+                r.activate()
+                p = {'reader': r.reader, 'responder': r.responders[0], 'child': r.conductor}[role]
+                p.near = False
+                r.finish_round()
+                self.assertEqual(r.phase, 'ожидание')
+                self.assertFalse(r.activate())
+                p.near = True
+                self.assertTrue(r.activate())
 
-    def test_resumption_resets_consecutive_full_breaks(self):
-        r = Ritual()
+    def test_third_guest_answers_in_time(self):
+        r = with_guests()
         r.activate()
-        r.reader.willing = False
         r.finish_round()
-        r.reader.willing = True
+        r.responders[0].willing = False
+        r.responders.append(Person('Эмма', bound=False))
         r.finish_round()
-        r.reader.willing = False
-        r.finish_round()
-        self.assertEqual((r.broken_rounds, r.phase), (1, 'чтение'))
+        self.assertEqual(r.progress, 2)
 
     def test_reader_change_breaks_order_even_if_replacement_is_ready(self):
-        r = Ritual()
+        r = with_guests()
         r.activate()
         r.finish_round()
-        r.change_reader(Person('Другой хранитель'))
+        r.change_reader(Person('Кларк'))
         r.finish_round()
-        self.assertEqual((r.progress, r.broken_rounds), (0, 0))
+        self.assertEqual((r.progress, r.phase), (0, 'ожидание'))
+        self.assertTrue(r.activate())
 
     def test_after_release_stopping_voices_cannot_restore_shield(self):
-        r = Ritual()
+        r = with_guests()
         r.activate()
         for _ in range(6):
             r.finish_round()

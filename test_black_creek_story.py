@@ -9,13 +9,28 @@ DOC = (ROOT / 'Блэк-Крик_сценарий.md').read_text(encoding='utf-8
 
 
 class StoryTests(unittest.TestCase):
-    def test_ritual_does_not_require_removed_apparatus_or_outsider(self):
+    def test_ritual_stays_oral(self):
         active = DOC.split('## Архив и проверка редакции', 1)[0]
-        for pattern in (r'катуш', r'\bОпор[аыуе]', r'пульт', r'перемыч', r'рычаг', r'пластин', r'станци[яию] [АБ]', r'доброволец извне'):
+        for pattern in (r'катуш', r'\bОпор[аыуе]', r'пульт', r'перемыч', r'рычаг', r'пластин', r'станци[яию] [АБ]'):
             self.assertNotRegex(active, pattern)
-        self.assertIn('один чтец, двое взрослых', active)
-        self.assertIn('Местные и чужаки подходят одинаково', active)
+        self.assertIn('Сама книга для обряда не нужна', active)
+        self.assertIn('минимум двое взрослых чужаков', active)
         self.assertIn('Шахта выбрана ради уединения', active)
+
+    def test_book_can_be_checked_without_trusting_reed(self):
+        for phrase in ('id="oath-book"', 'Все страницы пустые', 'Рид и Билл, даже не слыша друг друга',
+                       'На снимке у всех чистая бумага', 'Текст открывается только тем',
+                       'новорождённых и новых постоянных жителей'):
+            self.assertIn(phrase, DOC)
+
+    def test_refusal_is_effective(self):
+        for phrase in ('Если согласных меньше двух', 'Новых добровольцев за кадром не вводи',
+                       'Сара, Билл, охрана и другие местные не могут отвечать',
+                       'За их решения не бросают'):
+            self.assertIn(phrase, DOC)
+        for phrase in ('Сара и Кларк отвечают', 'Рид сам звал его отвечать',
+                       'местные способны провести обряд без героев'):
+            self.assertNotIn(phrase, DOC)
 
     def test_two_requests_and_childs_true_memory_gap_remain(self):
         for phrase in ('завтра в церковь, часа в два, после обеда', 'Помогите остановить обряд',

@@ -7,69 +7,65 @@ from black_creek_rules import Ritual, Person
 
 def play(key):
     r = Ritual()
-    events = []
+    guests = [Person('Алекс', bound=False), Person('Нора', bound=False)]
     if key == 'A':
-        r.activate()
-        for _ in range(6): r.finish_round()
-        events.append('Люди добровольно продолжают шесть раундов. Шоггот вышел, Щит пал.')
-        assert r.phase == 'выход' and not r.shield
-    elif key == 'B':
+        r.responders = [Person('Сара'), Person('Кларк')]
+        assert not r.activate() and r.shield
+        return r, ['Герои уехали. Сара и Кларк не могут ответить за них.']
+    if key == 'B':
+        r.responders = [guests[0], Person('Охранник')]
+        assert not r.activate() and r.shield
+        return r, ['Согласен один гость. Местный охранник не заменяет второго.']
+    r.responders = guests
+    if key == 'C':
+        guests[1].informed = False
+        assert not r.activate() and r.shield
+        return r, ['Гостю не сказали о потере защиты. Повторение слов вслепую не считается согласием.']
+    if key == 'D':
         r.conductor.near = False
-        assert not r.activate()
-        events.append('По условию кейса мать и сын приняли защиту до конца окна. Без мальчика чтение не начинается.')
-    elif key in ('C', 'D', 'I'):
-        r.activate()
-        for _ in range(5): r.finish_round()
-        if key == 'C':
-            r.responders[0].willing = False
-            events.append('Сара согласилась перестать отвечать; второго голоса не осталось.')
-        elif key == 'D':
-            r.reader.willing = False
-            events.append('Рид согласился остановиться; остальные не начали подмену.')
+        assert not r.activate() and r.shield
+        return r, ['Двое согласны, но Элайджа в другом месте. Чтение невозможно.']
+
+    assert r.activate()
+    for _ in range(5):
+        r.finish_round()
+    assert r.shield and r.progress == 5
+    if key == 'E':
+        guests[0].willing = False
+        r.finish_round()
+        assert r.progress == 0 and r.shield and not r.activate()
+        return r, ['Перед последним ответом один из двоих отказался. Призыв сорван.']
+    if key == 'F':
+        r.conductor.near = False
+        r.finish_round()
+        assert r.progress == 0 and r.shield and not r.activate()
+        return r, ['Элайджа согласился уйти и смог выйти вместе с Биллом. Счёт обнулился.']
+    if key in ('G', 'H'):
+        if key == 'G':
+            r.interrupt()
+            event = 'После сбоя те же участники решили сразу начать сначала.'
         else:
-            r.conductor.near = False
-            events.append('Билл и герои по условию кейса успели вывести мальчика; путь свободен, он согласен уйти.')
+            r.change_reader(Person('Кларк'))
+            event = 'Кларк заменил Рида и начал с первой строки. Гости снова согласились.'
         r.finish_round()
+        assert r.progress == 0 and r.activate()
+        for _ in range(6):
+            r.finish_round()
+        assert r.phase == 'выход' and not r.shield
+        return r, [event + ' Шесть новых раундов завершили призыв.']
+    if key == 'I':
+        guests[0].willing = False
+        r.responders.append(Person('Бен', bound=False))
         r.finish_round()
-        assert r.phase == 'сорван' and r.shield
-        events.append('Два полных раунда разрыва погасили связь. Сегодня повторного начала нет.')
-    elif key == 'E':
-        r.activate()
-        r.finish_round()
-        r.interrupt()
-        r.finish_round()
-        assert r.broken_rounds == 0
-        for _ in range(6): r.finish_round()
-        assert r.phase == 'выход'
-        events.append('Мимолётный сбой сбросил прогресс, но герои ушли. Шесть новых раундов завершили призыв.')
-    elif key == 'F':
-        r.responders[0].willing = False
-        r.responders.append(Person('Другой хранитель'))
-        assert r.activate()
-        for _ in range(6): r.finish_round()
-        events.append('Другой заранее подготовленный взрослый действительно заменил отказавшуюся Сару.')
-        assert r.phase == 'выход'
-    elif key == 'G':
-        assert not r.activate(hour=2705 / 60)
-        events.append('Окно пропущено. Заново начать после 21:05 нельзя.')
-    elif key == 'H':
-        r.activate()
-        r.finish_round()
-        r.change_reader(Person('Кларк'))
-        r.responders = [Person('Сара'), Person('Подготовленный хранитель')]
-        r.finish_round()
-        assert r.progress == 0
-        for _ in range(6): r.finish_round()
-        events.append('Кларк заменил Рида, а хранитель — Кларка в ответах. Замена чтеца сбила порядок; потом прочли заново.')
-    elif key == 'J':
-        r.activate()
-        for _ in range(6): r.finish_round()
-        r.reader.willing = False
-        r.conductor.near = False
-        r.finish_round()
-        events.append('После выхода голоса замолчали, ребёнок ушёл. Щит от этого не восстановился.')
-        assert not r.shield and r.phase == 'выход'
-    return r, events
+        assert r.phase == 'выход' and not r.shield
+        return r, ['Третий осведомлённый гость добровольно ответил вовремя вместо отказавшегося.']
+    assert key == 'J'
+    r.finish_round()
+    r.reader.willing = False
+    r.conductor.near = False
+    r.finish_round()
+    assert r.phase == 'выход' and not r.shield
+    return r, ['Двое гостей ответили шесть раз. После выхода уход мальчика и молчание чтеца не вернули Щит.']
 
 
 def main():
@@ -78,7 +74,7 @@ def main():
     if not result.wasSuccessful():
         for name, trace in result.errors + result.failures: print(name, trace)
         raise SystemExit(1)
-    lines = ['# Блэк-Крик — проверки устного обряда 3.4', '',
+    lines = ['# Блэк-Крик — проверки устного обряда 3.5', '',
              '10 детерминированных тест-кейсов переходов, без бросков. Это не игра с людьми, не симуляция боевого баланса SWADE и не измерение длительности сессии. Решения NPC, доступность людей, расстояние и успешное перемещение заданы условиями кейса; модель не решает их за игроков.', '',
              '| Кейс | Итог | Щит |', '|---|---|---|']
     details = []
