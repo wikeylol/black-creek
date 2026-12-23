@@ -17,7 +17,7 @@ button,input,.sidebar,.toolbar,.image-note{font-family:system-ui,-apple-system,"
 main{max-width:1080px;margin:0 auto;padding:24px 45px 90px}h1,h2,h3,h4{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.25;color:var(--green);scroll-margin-top:90px}h1{font-size:32px;letter-spacing:-.025em;margin:64px 0 25px;border-bottom:2px solid var(--accent);padding-bottom:18px}h1:first-of-type{font-size:42px;letter-spacing:.06em;margin-top:24px}h2{font-size:24px;margin:44px 0 16px}h3{font-size:19px;margin:30px 0 12px}h4{font-size:17px}
 p{margin:13px 0}li{margin:6px 0}strong{font-weight:750}blockquote{margin:23px 0;padding:9px 24px;border-left:4px solid var(--accent);background:#f0eee4;color:#39483e}blockquote p{margin:8px 0}hr{border:0;border-top:1px solid var(--line);margin:40px 0}pre{overflow:auto;background:#edf0e9;border:1px solid var(--line);border-radius:6px;padding:18px;font-size:13px;line-height:1.5}code{font-size:.9em}a[id]{display:block;scroll-margin-top:95px}
 blockquote.check-block{border-left:5px solid #2c668e;background:#edf5fa;color:#203e53;padding:13px 22px;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;border-radius:0 7px 7px 0}blockquote.check-block>p:first-child{font-size:12px;line-height:1.5;font-weight:750;letter-spacing:.055em;color:#205578;border-bottom:1px solid #bed5e5;padding-bottom:9px;margin-bottom:12px}blockquote.check-block strong{color:#204e70}
-.table-scroll{overflow-x:auto;margin:20px 0}table{border-collapse:collapse;width:100%;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px;line-height:1.55}th,td{padding:12px 13px;border:1px solid var(--line);text-align:left;vertical-align:top;min-width:90px}th{background:#e5ece2;color:var(--green);font-weight:700}tbody tr:nth-child(even){background:#f2f3ed}
+.technical-reference{border:1px solid var(--line);border-radius:8px;padding:16px 20px;margin:30px 0;background:#f0f2e9}.technical-reference>summary{cursor:pointer;font:600 16px/1.5 system-ui,sans-serif;color:var(--green)}.technical-reference>summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}.table-scroll{overflow-x:auto;margin:20px 0}table{border-collapse:collapse;width:100%;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:13px;line-height:1.55}th,td{padding:12px 13px;border:1px solid var(--line);text-align:left;vertical-align:top;min-width:90px}th{background:#e5ece2;color:var(--green);font-weight:700}tbody tr:nth-child(even){background:#f2f3ed}
 #scenario img{display:block;width:100%;height:auto;max-height:540px;object-fit:contain;background:#111b15;border-radius:8px;margin:22px auto 7px}a.image-link{display:block;position:relative}a.image-link::after{content:"Открыть на экране игроков ↗";position:absolute;bottom:15px;right:12px;font:12px system-ui,sans-serif;background:rgba(15,29,22,.9);color:#fff;padding:7px 11px;border-radius:5px}.image-note{font-size:12px;color:var(--muted)}.footer{font:12px/1.6 system-ui,sans-serif;color:var(--muted);border-top:1px solid var(--line);padding-top:22px;margin-top:60px}
 @media(max-width:1000px){.sidebar{width:245px}.workspace{margin-left:245px}main{padding:20px 25px 60px}.toolbar{padding:10px 20px;gap:10px}}
 @media(max-width:760px){.sidebar{transform:translateX(-100%);width:278px;box-shadow:10px 0 35px #0004}.workspace{margin-left:0}body.menu-open .sidebar{transform:translateX(0)}#menu-button{display:inline-block}.toolbar .label{display:none}.toolbar{gap:10px;justify-content:space-between}main{padding:12px 19px 60px}h1{font-size:27px}h1:first-of-type{font-size:34px}h2{font-size:22px}blockquote{padding:7px 17px}body.menu-open .workspace::after{content:"";position:fixed;inset:0;background:#0005;z-index:35;pointer-events:none}}
@@ -35,8 +35,8 @@ blockquote.check-block{border-left:5px solid #2c668e;background:#edf5fa;color:#2
 <a href="#contents">Оглавление</a><a href="#characters">Персонажи</a><a href="#locations">Локации</a><a href="#gallery">Иллюстрации</a><a href="#checks">Проверки</a><a href="#clues">Матрица улик</a><a href="#timeline">Хронология</a><a href="#town-map">Карта города</a><a href="#factions">Знания фракций</a>
 <h2>Сцены</h2>
 <a href="#player-characters">Пять героев игроков</a><a href="Блэк-Крик_герои.html" target="_blank" rel="noopener">Листы для игроков ↗</a>
-<a href="#short-1">1 · Дорога и пещеры</a><a href="#short-2">2 · Закусочная</a><a href="#short-3">3 · Единственный SOS</a><a href="#short-4">4 · Культ</a><a href="#short-5">5 · Шахта и развязка</a><a href="#outside-world">Уход из города</a>
-<h2>Финал</h2><a href="#ritual-turns">Порядок раунда</a><a href="#ritual-states">Состояния контура</a><a href="#pact">Договор и раскол</a><a href="#npc-stats">Характеристики NPC</a><a href="#endings">Концовки</a>
+<a href="#short-1">1 · Мальчик и пикап</a><a href="#short-2">2 · Просьба Сары</a><a href="#short-3">3 · Предупреждение Билла</a><a href="#short-4">4 · Церковь после обеда</a><a href="#short-5">5 · Решение и шахта</a><a href="#outside-world">Уход из города</a>
+<h2>Финал</h2><a href="#endings">Концовки</a><details><summary>Техническая справка</summary><a href="#ritual-turns">Порядок раунда</a><a href="#ritual-states">Числовая таблица</a><a href="#pact">Дополнительно: договор</a><a href="#npc-stats">Характеристики NPC</a></details>
 <details><summary>Имена и персонажи</summary><div id="cast-nav"></div></details>
 <details><summary>Все разделы</summary><div id="outline-nav"></div></details>
 </nav>
@@ -57,6 +57,21 @@ blockquote.check-block{border-left:5px solid #2c668e;background:#edf5fa;color:#2
 <script>
 'use strict';
 const reader = document.getElementById('scenario');
+const technicalStart = reader.querySelector('#shield-rules')?.closest('p');
+const technicalEnd = reader.querySelector('#player-characters')?.closest('p');
+if (technicalStart && technicalEnd) {
+  const fold = document.createElement('details');fold.className = 'technical-reference';
+  const summary = document.createElement('summary');summary.textContent = 'Справка по обряду и характеристикам — открыть при необходимости';
+  fold.appendChild(summary);technicalStart.before(fold);
+  let node = technicalStart;
+  while (node && node !== technicalEnd) {const next = node.nextElementSibling;fold.appendChild(node);node = next;}
+}
+function revealReference() {
+  const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  const fold = target?.closest('details.technical-reference');
+  if (fold) {fold.open = true;requestAnimationFrame(() => target.scrollIntoView({block:'start'}));}
+}
+addEventListener('hashchange',revealReference);revealReference();
 const playerPage = 'Блэк-Крик_экран.html';
 const assetPattern = /^assets\/(?:illustrations\/[a-z0-9-]+\.png|photos\/[a-z0-9-]+\.jpe?g|maps\/[a-z0-9-]+\.svg)$/i;
 const playerHref = src => playerPage + '?image=' + encodeURIComponent(src);

@@ -14,7 +14,7 @@ class ShortSessionTests(unittest.TestCase):
         self.assertEqual(headings, ['1', '2', '3', '4', '5'])
         plan = doc.split('<a id="session-plan"></a>', 1)[1].split('<a id="gm-clock"></a>', 1)[0]
         minutes = [int(value) for value in re.findall(r'^\| (?:\[.+|Эпилог) \| (\d+) \|', plan, re.M)]
-        self.assertEqual(minutes, [45, 45, 15, 25, 60, 10])
+        self.assertEqual(minutes, [45, 30, 30, 35, 50, 10])
         self.assertEqual(sum(minutes), 200)
         self.assertIn('Реальное время и время истории различаются', plan)
 

@@ -258,7 +258,18 @@ class RitualTests(unittest.TestCase):
         ritual.set_conductor(False)
         self.assertEqual(ritual.phase, 'управляемый')
         self.assertEqual(ritual.gifts, {'Лия'})
-        self.assertTrue(ritual.shield)
+        self.assertFalse(ritual.shield)
+
+    def test_completed_release_always_loses_shield_even_with_a_pact(self):
+        for names in ((), ('Лия',)):
+            with self.subTest(witnesses=names):
+                ritual = self.manifested(names)
+                self.assertTrue(ritual.shield)  # There are still two rounds to close it.
+                ritual.finish_round()
+                self.assertTrue(ritual.shield)
+                ritual.finish_round()
+                self.assertFalse(ritual.shield)
+                self.assertEqual(ritual.phase, 'управляемый' if names else 'неуправляемый')
 
     def test_equipment_follows_calendar_not_scene_number(self):
         self.assertEqual([equipment_at(h) for h in (19, 41.49, 41.5, 41.75, 42, 42.5)],

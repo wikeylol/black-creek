@@ -259,7 +259,7 @@ class Ritual:
             if self.settling_elapsed >= self.rules.settling:
                 if self.provisional_control:
                     self.phase = 'управляемый'
-                    self.shield = True
+                    self.shield = False  # Release consumes the barrier even with a binding pact.
                     self.gifts = set(self.eligible)
                 else:
                     self.phase = 'неуправляемый'
