@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 860" role="img" aria-labelledby="title desc">
+<title id="title">БЛЭК-КРИК</title><desc id="desc">Три улицы · горная долина Западной Виргинии</desc>
+<defs><pattern id="trees" width="84" height="76" patternUnits="userSpaceOnUse"><path d="M20 12l-11 21h7l-12 19h32L24 33h7Z M62 40l-9 17h6l-10 15h27L66 57h5Z" fill="#315647" opacity=".33"/></pattern></defs>
+<style>text{font-family:Arial,"DejaVu Sans",sans-serif;fill:#263e35}.muted{fill:#61746a}.road-label{fill:#755b36;font-weight:700;letter-spacing:1px}.small{fill:#65756b}.water{fill:none;stroke:#699fa3;stroke-width:14;opacity:.65}.road{fill:none;stroke:#c4ad7c;stroke-width:38;stroke-linejoin:round;stroke-linecap:round}.center{fill:none;stroke:#f8f0d7;stroke-width:2;stroke-dasharray:10 12}.walk{fill:none;stroke:#d0c4a6;stroke-width:8}.route{fill:none;stroke:#9b4e3b;stroke-width:5;stroke-dasharray:9 7}.pin{fill:#a73e36;stroke:#fff8e9;stroke-width:4}</style>
+<rect width="1200" height="860" fill="#edf0df"/><rect y="165" width="1200" height="610" fill="url(#trees)"/>
+<rect width="1200" height="155" fill="#183b32"/>
+<text x="44" y="61" font-family="Arial,sans-serif" font-size="35" font-weight="700" letter-spacing="3" style="fill:#fff8e9">БЛЭК-КРИК</text>
+<text x="44" y="96" font-family="Arial,sans-serif" font-size="18" style="fill:#d6e1d1">Три улицы · горная долина Западной Виргинии</text>
+<text x="44" y="133" font-family="Arial,sans-serif" font-size="19" font-weight="700" style="fill:#f4c59c">СЕЙЧАС: Магазин Уолтера</text>
+<path d="M65 230Q15 305 100 420H1110 M380 205V697 M850 205V697" class="road"/>
+<path d="M65 230Q15 305 100 420H1110 M380 205V697 M850 205V697" class="center"/>
+<path d="M0 730Q150 690 300 735T600 730T900 735T1200 710" class="water"/>
+<text x="67" y="202" font-size="17" class="" text-anchor="start">К северной дороге</text>
+<text x="67" y="224" font-size="17" class="" text-anchor="start">и развилке к шахте</text>
+<text x="450" y="404" font-size="17" class="road-label" text-anchor="start">ГЛАВНАЯ УЛИЦА · 600 м</text>
+<g transform="translate(402 640) rotate(-90)"><text x="0" y="0" font-size="17" class="road-label" text-anchor="start">ЦЕРКОВНЫЙ ПЕРЕУЛОК · 300 м</text></g>
+<g transform="translate(829 650) rotate(-90)"><text x="0" y="0" font-size="17" class="road-label" text-anchor="start">СОСНОВАЯ УЛИЦА · 350 м</text></g>
+<path d="M1137 235v-49l-9 15m9-15 9 15" fill="none" stroke="#263e35" stroke-width="3"/>
+<text x="1137" y="177" font-size="20" class="" text-anchor="middle">С</text>
+<path d="M180 325L180 420" class="walk"/>
+<rect x="147" y="302" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M141 303L180 282L219 303Z" fill="#7e8770"/>
+<text x="180" y="332" font-size="21" class="" text-anchor="middle">1</text>
+<text x="180" y="378" font-size="17" class="" text-anchor="middle">Мотель Хелен</text>
+<path d="M180 520L180 420" class="walk"/>
+<rect x="147" y="497" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M141 498L180 477L219 498Z" fill="#7e8770"/>
+<text x="180" y="527" font-size="21" class="" text-anchor="middle">2</text>
+<text x="180" y="573" font-size="17" class="" text-anchor="middle">Мастерская Гарри</text>
+<path d="M300 255L380 255" class="walk"/>
+<rect x="267" y="232" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M261 233L300 212L339 233Z" fill="#7e8770"/>
+<text x="300" y="262" font-size="21" class="" text-anchor="middle">3</text>
+<text x="300" y="308" font-size="17" class="" text-anchor="middle">Церковь Св. Марка</text>
+<path d="M300 535L380 535" class="walk"/>
+<rect x="267" y="512" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M261 513L300 492L339 513Z" fill="#7e8770"/>
+<text x="300" y="542" font-size="21" class="" text-anchor="middle">4</text>
+<text x="300" y="588" font-size="17" class="" text-anchor="middle">Участок шерифа</text>
+<path d="M455 650L380 650" class="walk"/>
+<rect x="422" y="627" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M416 628L455 607L494 628Z" fill="#7e8770"/>
+<text x="455" y="657" font-size="21" class="" text-anchor="middle">5</text>
+<text x="455" y="703" font-size="17" class="" text-anchor="middle">Дом Билла</text>
+<path d="M585 520L585 420" class="walk"/>
+<rect x="552" y="497" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M546 498L585 477L624 498Z" fill="#7e8770"/>
+<text x="585" y="527" font-size="21" class="" text-anchor="middle">6</text>
+<text x="585" y="573" font-size="17" class="" text-anchor="middle">Закусочная Мэгги</text>
+<path d="M705 325L705 420" class="walk"/>
+<rect x="672" y="302" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M666 303L705 282L744 303Z" fill="#7e8770"/>
+<text x="705" y="332" font-size="21" class="" text-anchor="middle">7</text>
+<text x="705" y="378" font-size="17" class="" text-anchor="middle">Магазин Уолтера</text>
+<path d="M945 265L850 265" class="walk"/>
+<rect x="912" y="242" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M906 243L945 222L984 243Z" fill="#7e8770"/>
+<text x="945" y="272" font-size="21" class="" text-anchor="middle">8</text>
+<text x="945" y="318" font-size="17" class="" text-anchor="middle">Дом Уордов</text>
+<path d="M1060 265L850 265" class="walk"/>
+<rect x="1027" y="242" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M1021 243L1060 222L1099 243Z" fill="#7e8770"/>
+<text x="1060" y="272" font-size="21" class="" text-anchor="middle">9</text>
+<text x="1060" y="318" font-size="17" class="" text-anchor="middle">Эвелин</text>
+<path d="M950 605L850 605" class="walk"/>
+<rect x="917" y="582" width="66" height="46" rx="5" fill="#f9f3df" stroke="#6b7963" stroke-width="2"/>
+<path d="M911 583L950 562L989 583Z" fill="#7e8770"/>
+<text x="950" y="612" font-size="21" class="" text-anchor="middle">10</text>
+<path d="M985 585v-53m-16 12h32m-26-12h20" stroke="#53675a" stroke-width="3"/>
+<text x="950" y="658" font-size="17" class="" text-anchor="middle">Дом Рика · радио</text>
+<rect x="465" y="289" width="40" height="32" rx="3" fill="#c6ceb5" stroke="#91a184"/><path d="M460 289l25-15 25 15Z" fill="#98a68b"/>
+<rect x="565" y="289" width="40" height="32" rx="3" fill="#c6ceb5" stroke="#91a184"/><path d="M560 289l25-15 25 15Z" fill="#98a68b"/>
+<rect x="665" y="634" width="40" height="32" rx="3" fill="#c6ceb5" stroke="#91a184"/><path d="M660 634l25-15 25 15Z" fill="#98a68b"/>
+<rect x="535" y="634" width="40" height="32" rx="3" fill="#c6ceb5" stroke="#91a184"/><path d="M530 634l25-15 25 15Z" fill="#98a68b"/>
+<rect x="1020" y="494" width="40" height="32" rx="3" fill="#c6ceb5" stroke="#91a184"/><path d="M1015 494l25-15 25 15Z" fill="#98a68b"/>
+<circle cx="705" cy="325" r="47" fill="#bc493b" opacity=".14"/><circle cx="705" cy="325" r="39" fill="none" stroke="#a73e36" stroke-width="5"/><path class="pin" d="M705 290l-13-25h26Z"/>
+<rect y="776" width="1200" height="84" fill="#e3e6d3"/>
+<text x="42" y="810" font-size="17" class="" text-anchor="start">От Мэгги: дом Уордов 3 минуты · радио Рика 5 минут · церковь 5 минут пешком.</text>
+<text x="42" y="840" font-size="16" class="muted" text-anchor="start">Схема не в масштабе · красная отметка — место текущего эпизода</text>
+</svg>

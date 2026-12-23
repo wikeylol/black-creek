@@ -124,7 +124,7 @@ def region(current):
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     files = {'town-overview.svg': town()}
-    for place in ('arrival', 'diner', 'radio', 'church', 'wards', 'workshop'):
+    for place in ('arrival', 'diner', 'radio', 'church', 'wards', 'workshop', 'store', 'sheriff', 'motel'):
         files[f'town-{place}.svg'] = town(place)
     for place in ('road', 'pickup', 'caves', 'mine'):
         files[f'region-{place}.svg'] = region(place)

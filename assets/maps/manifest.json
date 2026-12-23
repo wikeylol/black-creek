@@ -35,6 +35,21 @@
     "revealsCavePassage": false
   },
   {
+    "file": "assets/maps/town-store.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-sheriff.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
+    "file": "assets/maps/town-motel.svg",
+    "kind": "location-map",
+    "revealsCavePassage": false
+  },
+  {
     "file": "assets/maps/region-road.svg",
     "kind": "location-map",
     "revealsCavePassage": false

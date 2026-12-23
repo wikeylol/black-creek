@@ -12,8 +12,8 @@ DOC = (ROOT / 'Блэк-Крик_сценарий.md').read_text(encoding='utf-8
 class MapTests(unittest.TestCase):
     def test_every_map_is_valid_local_and_script_free(self):
         manifest = json.loads((ROOT / 'assets/maps/manifest.json').read_text(encoding='utf-8'))
-        self.assertEqual(len(manifest), 11)
-        self.assertEqual(len({item['file'] for item in manifest}), 11)
+        self.assertEqual(len(manifest), 14)
+        self.assertEqual(len({item['file'] for item in manifest}), 14)
         for item in manifest:
             with self.subTest(file=item['file']):
                 self.assertIn(item['file'], DOC)
